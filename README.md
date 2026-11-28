@@ -2,6 +2,8 @@
 
 Node.js utility to download twitch clips from a specific broadcaster.
 
+> ⚠️ **WARNING:** This is severely deprecated and probably doesn't work anymore. It can be useful as a reference repo in general but I would highly advise *not* using this software anymore.
+
 ## Prerequisites
 
 - [Node.js v8.17.0](https://nodejs.org/download/release/v8.17.0/) (Any node major version 8 or higher *should* work, it just hasn't been tested).
